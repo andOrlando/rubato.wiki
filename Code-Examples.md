@@ -1,0 +1,1 @@
+Here will be a bunch of cool stuff people have done with rubato or maybe not maybe it'll just be really simple exapmles or something idk
