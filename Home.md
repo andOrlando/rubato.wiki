@@ -1,0 +1,1 @@
+This wiki will eventually house code examples, the math behind it, installation instructions and everything else. Basically, the README is too large and wikis are cool so I'll probably gradually move stuff from there to here.
